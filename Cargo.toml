@@ -1,0 +1,17 @@
+[package]
+name = "dmcli"
+version = "0.4.0"
+license = "Apache-2.0"
+description = "Unofficial command-line wallet and validator tool for the IceRoot testnet"
+repository = "https://github.com/darkmatter-sudo/dmcli"
+publish = false
+edition = "2024"
+
+[dependencies]
+iceroot-sdk = { path = "deps/sdk-rust/crates/iceroot-sdk", features = ["http"] }
+iceroot-sdk-id = { path = "deps/sdk-rust/crates/iceroot-sdk-id" }
+rpassword = "7"
+zeroize = "1"
+heartwood-keystore = { path = "hw/keystore" }
+tokio = { version = "1", features = ["rt", "macros", "time"] }
+serde_json = "1"

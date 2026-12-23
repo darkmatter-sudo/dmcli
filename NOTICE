@@ -1,0 +1,18 @@
+dmcli
+Copyright (C) 2026 darkmatter
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This is an unofficial project. It is not made, endorsed or reviewed by IceRoot or Mono Labs R&D LLC.
+
+build.sh downloads and builds against these works at the commits it names. They are not copied into this
+repository and keep their own licences and notices:
+
+  IceRoot SDK for Rust, Copyright (C) 2026 Mono Labs R&D LLC, Apache-2.0
+  https://github.com/iceroot-network/sdk-rust
+
+  heartwood-keystore and heartwood-memlock from Heartwood Core, Copyright (C) 2026 Mono Labs R&D LLC, Apache-2.0
+  https://github.com/iceroot-network/heartwood-core
+  The Cargo.toml files under hw/ are adapted from those two crates.
+
+"IceRoot", "Heartwood" and "ROOT" are trademarks of Mono Labs R&D LLC, used here only to say what this tool
+works with.
